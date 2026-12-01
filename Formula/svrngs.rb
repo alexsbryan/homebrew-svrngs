@@ -8,23 +8,23 @@ class Svrngs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/alexsbryan/svrngs/releases/download/v1.15.0/svrngs-darwin-aarch64.tar.gz"
-      sha256 "56bae289383b3e377df011d2f294ad3acfe0fa6084bc8836b68cbb0d573097c9"
+      url "https://github.com/alexsbryan/svrngs/releases/download/v1.16.0/svrngs-darwin-aarch64.tar.gz"
+      sha256 "c22da2cd47bc6bf5bdc89cd1d18c33b6221cf9230dde1b29bcee848023047ac0"
     end
     on_intel do
-      url "https://github.com/alexsbryan/svrngs/releases/download/v1.15.0/svrngs-darwin-x86_64.tar.gz"
-      sha256 "5194292697bbeacbfe74ab98240401c88f422e064e40c14162a67997b7fac9ab"
+      url "https://github.com/alexsbryan/svrngs/releases/download/v1.16.0/svrngs-darwin-x86_64.tar.gz"
+      sha256 "8455d026f5d4a1d8c6c269c30965a745abc426021ea34391c8983679adef3078"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alexsbryan/svrngs/releases/download/v1.15.0/svrngs-linux-aarch64.tar.gz"
-      sha256 "55ec55595c2f6429518cca0e205255646c1eb68caede39d59fbf9260c4d8db5c"
+      url "https://github.com/alexsbryan/svrngs/releases/download/v1.16.0/svrngs-linux-aarch64.tar.gz"
+      sha256 "b4b2e2933344039eb00efc06c2086319f7c3d8fd47ef41d40c0a5d9203faa8f9"
     end
     on_intel do
-      url "https://github.com/alexsbryan/svrngs/releases/download/v1.15.0/svrngs-linux-x86_64.tar.gz"
-      sha256 "c14e97b7c88ba1108228ac41aa889710c3877704d84549f269a4a46a1e883f0d"
+      url "https://github.com/alexsbryan/svrngs/releases/download/v1.16.0/svrngs-linux-x86_64.tar.gz"
+      sha256 "5a44191510494083f48365c4bb1478d904800d1f83b85db372b5ad8a6b0c7cb0"
     end
   end
 
